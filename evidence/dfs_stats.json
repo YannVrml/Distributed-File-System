@@ -1,0 +1,47 @@
+{
+  "input": {
+    "filename": "records.csv",
+    "size_bytes": 70,
+    "num_pages": 1,
+    "pages": [
+      {
+        "page_no": 0,
+        "guid": "21775",
+        "replicas": [
+          "30202",
+          "34527",
+          "47441"
+        ]
+      }
+    ],
+    "version": 2
+  },
+  "output": {
+    "filename": "sorted_records.csv",
+    "size_bytes": 70,
+    "num_pages": 1,
+    "pages": [
+      {
+        "page_no": 0,
+        "guid": "60043",
+        "replicas": [
+          "1116",
+          "19891",
+          "30202"
+        ]
+      }
+    ],
+    "version": 2
+  },
+  "sort": {
+    "input_records": 7,
+    "output_records": 7,
+    "partitions": {
+      "1116": 1,
+      "19891": 3,
+      "30202": 2,
+      "34527": 0,
+      "47441": 1
+    }
+  }
+}

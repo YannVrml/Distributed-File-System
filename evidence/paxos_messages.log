@@ -1,0 +1,28 @@
+ACCEPT(slot=1, ballot=1) -> r1
+ACCEPT(slot=1, ballot=1) -> r2
+ACCEPT(slot=1, ballot=1) -> r3
+LEARN(slot=1, ballot=1) -> r1
+LEARN(slot=1, ballot=1) -> r2
+LEARN(slot=1, ballot=1) -> r3
+COMMIT slot=1, learns=3
+ACCEPT(slot=2, ballot=2) -> r1
+ACCEPT(slot=2, ballot=2) -> r2
+ACCEPT(slot=2, ballot=2) -> r3
+LEARN(slot=2, ballot=2) -> r1
+LEARN(slot=2, ballot=2) -> r2
+LEARN(slot=2, ballot=2) -> r3
+COMMIT slot=2, learns=3
+ACCEPT(slot=3, ballot=3) -> r1
+ACCEPT(slot=3, ballot=3) -> r2
+ACCEPT(slot=3, ballot=3) -> r3
+LEARN(slot=3, ballot=3) -> r1
+LEARN(slot=3, ballot=3) -> r2
+LEARN(slot=3, ballot=3) -> r3
+COMMIT slot=3, learns=3
+ACCEPT(slot=4, ballot=4) -> r1
+ACCEPT(slot=4, ballot=4) -> r2
+ACCEPT(slot=4, ballot=4) -> r3
+LEARN(slot=4, ballot=4) -> r1
+LEARN(slot=4, ballot=4) -> r2
+LEARN(slot=4, ballot=4) -> r3
+COMMIT slot=4, learns=3
