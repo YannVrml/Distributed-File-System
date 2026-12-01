@@ -1,7 +1,5 @@
 # Distributed File System on Chord (with Simplified Paxos)
 
-Yann Vermeulen, Luke Nguyen, Jonathan Corona.
-
 This repository contains:
 
 - Chord ring routing with deterministic keys
