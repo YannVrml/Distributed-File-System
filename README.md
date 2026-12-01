@@ -112,8 +112,7 @@ Generated files in `evidence/`:
 - `sorted_records.csv`
 - `sorted_check.txt`
 
-## Suggested Demo Script (TA/Professor)
-
+## Suggested Demo Script
 ```text
 1. python3 main.py shell
 2. touch records.csv
